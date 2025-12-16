@@ -45,7 +45,7 @@ header nav a:hover {
 /* Hero Section */
 #home {
     background-color: #f0f8ff;
-    color: #007BFF;
+    color: #000000;
     text-align: center;
     padding: 6rem 2rem;
 }
@@ -179,7 +179,7 @@ footer {
     }
 
     .hero-text h1 {
-        font-size: 2rem;
+        font-size: 3rem;
     }
 
     .lightbox {

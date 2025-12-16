@@ -4,94 +4,127 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ER Print and Design</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Font -->
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- Header -->
-    <header>
-        <div class="logo">
-            <img src="images/logo.jpg" alt="ER Print and Design Logo">
-        </div>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#gallery">Gallery</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
 
-    <!-- Hero Section -->
-    <section id="home">
-        <div class="hero-text">
-            <h1>Welcome to ER Print and Design</h1>
-            <p>Creative printing and design solutions for your business.</p>
-            <a href="#gallery" class="btn">View Our Work</a>
-        </div>
-    </section>
+<!-- ================= HEADER ================= -->
+<header>
+    <div class="logo">
+        <img src="images/logo.jpg" alt="ER Print and Design Logo">
+    </div>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
 
-    <!-- Gallery Section -->
-    <section id="gallery">
-        <h2>Examples of Design</h2>
-        <div class="gallery-grid">
-            <div class="gallery-item"><img src="images/1ster.jpg" alt="Sample 1"></div>
-            <div class="gallery-item"><img src="images/2nder.jpg" alt="Sample 2"></div>
-            <div class="gallery-item"><img src="images/3rder.jpg" alt="Sample 3"></div>
-            <div class="gallery-item"><img src="images/4ther.jpg" alt="Sample 4"></div>
-            <div class="gallery-item"><img src="images/5ther.jpg" alt="Sample 5"></div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact">
-    <h2>Contacts</h2>
-    <p>Email: <a href="https://mail.google.com/mail/?view=cm&to=huckzordick@gmail.com" target="_blank">huckzordick@gmail.com</a></p>
-    <p>Phone: <a href="tel:+639067905571">09067905571</a></p>
-    <p>Address: Chico St, Phase5 Garden Village, Pulong Buhangin, Sta Maria, Bulacan</p>
-    <p>Facebook: <a href="https://www.facebook.com/profile.php?id=61557570436481" target="_blank">Visit our Facebook Page</a></p>
+<!-- ================= HERO SECTION ================= -->
+ 
+<section id="home">
+    <div class="hero-text">
+        <h1>ER Print and Design</h1>
+        <p>✔ Affordable Prices ✔ Quality Materials ✔ Fast Turnaround</p>
+        <p>Tarpaulin • T-Shirt Printing • Logo Design • Stickers • Business Materials</p>
+        <p>Creative printing and professional design solutions for your business</p>
+        <a href="#gallery" class="btn">View Our Work</a>
+    </div>
 </section>
 
+<!-- ================= GALLERY ================= -->
+<section id="gallery">
+    <h2>Examples of Design</h2>
 
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2025 ER Print and Design. All rights reserved.</p>
-    </footer>
-
-    <!-- Lightbox Modal -->
-    <div id="lightbox" class="lightbox">
-        <span class="close">&times;</span>
-        <img class="lightbox-img" src="" alt="Expanded Image">
+    <div class="gallery-grid">
+        <div class="gallery-item">
+            <img src="images/1ster.jpg" alt="Design Sample 1">
+        </div>
+        <div class="gallery-item">
+            <img src="images/2nder.jpg" alt="Design Sample 2">
+        </div>
+        <div class="gallery-item">
+            <img src="images/3rder.jpg" alt="Design Sample 3">
+        </div>
+        <div class="gallery-item">
+            <img src="images/4ther.jpg" alt="Design Sample 4">
+        </div>
+        <div class="gallery-item">
+            <img src="images/5ther.jpg" alt="Design Sample 5">
+        </div>
+        <div class="gallery-item">
+            <img src="images/6ther.jpg" alt="Design Sample 6">
+        </div>
     </div>
+</section>
 
-    <!-- JavaScript for Lightbox -->
-    <script>
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImg = document.querySelector('.lightbox-img');
-    const closeBtn = document.querySelector('.lightbox .close');
-    const galleryImages = document.querySelectorAll('.gallery-item img');
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+    <h2>Contacts</h2>
+    <p>Email:
+        <a href="https://mail.google.com/mail/?view=cm&to=huckzordick@gmail.com" target="_blank">
+            huckzordick@gmail.com
+        </a>
+    </p>
+    <p>Phone:
+        <a href="tel:+639067905571">0906 790 5571</a>
+    </p>
+    <p>Address: Chico St, Phase 5 Garden Village, Pulong Buhangin, Sta. Maria, Bulacan</p>
+    <p>Facebook:
+        <a href="https://www.facebook.com/profile.php?id=61557570436481" target="_blank">
+            Visit our Facebook Page
+        </a>
+    </p>
+</section>
 
-    galleryImages.forEach(img => {
-        img.addEventListener('click', () => {
-            lightboxImg.src = img.src;
-            lightbox.style.display = 'block'; // Make visible
-            setTimeout(() => {
-                lightbox.classList.add('show'); // Trigger fade + zoom
-            }, 10);
-        });
-    });
+<!-- ================= FOOTER ================= -->
+<footer>
+    <p>&copy; 2025 ER Print and Design. All rights reserved.</p>
+</footer>
 
-    function closeLightbox() {
-        lightbox.classList.remove('show'); // Fade out + zoom out
+<!-- ================= LIGHTBOX ================= -->
+<div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img" src="" alt="Expanded Image">
+</div>
+
+<!-- ================= JAVASCRIPT ================= -->
+<script>
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.querySelector('.lightbox-img');
+const closeBtn = document.querySelector('.lightbox .close');
+const galleryImages = document.querySelectorAll('.gallery-item img');
+
+galleryImages.forEach(img => {
+    img.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightbox.style.display = 'block';
         setTimeout(() => {
-            lightbox.style.display = 'none'; // Hide completely
-        }, 500); // match CSS transition
-    }
-
-    closeBtn.addEventListener('click', closeLightbox);
-    lightbox.addEventListener('click', e => {
-        if (e.target === lightbox) closeLightbox();
+            lightbox.classList.add('show');
+        }, 10);
     });
-    </script>
+});
+
+function closeLightbox() {
+    lightbox.classList.remove('show');
+    setTimeout(() => {
+        lightbox.style.display = 'none';
+    }, 500);
+}
+
+closeBtn.addEventListener('click', closeLightbox);
+
+lightbox.addEventListener('click', e => {
+    if (e.target === lightbox) closeLightbox();
+});
+</script>
+
 </body>
 </html>

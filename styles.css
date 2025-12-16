@@ -17,7 +17,7 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 1rem 3rem;
-    background-color: #007BFF; /* Blue header */
+    background-color: #007BFF;
     color: white;
 }
 
@@ -44,7 +44,7 @@ header nav a:hover {
 
 /* Hero Section */
 #home {
-    background-color: #f0f8ff; /* Light blue background */
+    background-color: #f0f8ff;
     color: #007BFF;
     text-align: center;
     padding: 6rem 2rem;
@@ -79,7 +79,6 @@ header nav a:hover {
 #gallery {
     padding: 4rem 2rem;
     text-align: center;
-    background-color: #ffffff;
 }
 
 #gallery h2 {
@@ -96,7 +95,6 @@ header nav a:hover {
 
 .gallery-item img {
     width: 100%;
-    height: auto;
     border-radius: 10px;
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
     transition: transform 0.3s, box-shadow 0.3s;
@@ -108,7 +106,7 @@ header nav a:hover {
     box-shadow: 0 6px 15px rgba(0,0,0,0.2);
 }
 
-/* Contact Section */
+/* Contact */
 #contact {
     background-color: #f0f8ff;
     padding: 4rem 2rem;
@@ -117,8 +115,8 @@ header nav a:hover {
 
 #contact a {
     color: #007BFF;
-    text-decoration: none;
     font-weight: bold;
+    text-decoration: none;
 }
 
 #contact a:hover {
@@ -133,52 +131,44 @@ footer {
     padding: 1.5rem;
 }
 
-/* Lightbox / Modal with Fade + Zoom */
+/* Lightbox */
 .lightbox {
     display: none;
     opacity: 0;
-    transform: translate(-50%, -50%) scale(0.8); /* Start slightly smaller */
+    transform: translate(-50%, -50%) scale(0.8);
     position: fixed;
     z-index: 1000;
     top: 50%;
     left: 50%;
     width: 50%;
     max-width: 600px;
-    background-color: rgba(255, 255, 255, 0.95);
+    background-color: rgba(255,255,255,0.95);
     border: 2px solid #007BFF;
     border-radius: 10px;
     padding: 1rem;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
-    transition: opacity 0.5s ease, transform 0.5s ease; /* fade + zoom */
+    transition: 0.5s;
 }
 
 .lightbox.show {
     opacity: 1;
-    transform: translate(-50%, -50%) scale(1); /* Zoom in */
+    transform: translate(-50%, -50%) scale(1);
 }
 
 .lightbox-img {
     width: 100%;
-    height: auto;
-    display: block;
 }
 
 .lightbox .close {
     position: absolute;
     top: 5px;
     right: 10px;
-    color: #007BFF;
     font-size: 2rem;
-    font-weight: bold;
     cursor: pointer;
+    color: #007BFF;
 }
 
 /* Responsive */
 @media(max-width: 600px) {
-    .hero-text h1 {
-        font-size: 2rem;
-    }
-
     header {
         flex-direction: column;
         gap: 1rem;
@@ -186,7 +176,10 @@ footer {
 
     header nav ul {
         flex-direction: column;
-        gap: 1rem;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
     }
 
     .lightbox {
